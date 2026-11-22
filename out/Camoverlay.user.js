@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Camoverlay
 // @namespace    https://github.com/Sonyo-UwU/
-// @version      1.18.0
+// @version      1.18.1
 // @description  A remake of Blue Marble
 // @author       Sonyo
 // @license      ISC
@@ -1371,7 +1371,7 @@ function injectOverlay() {
 .ca-display-coords {
     font-size: 11px;
     padding-inline: calc(var(--spacing)*1.5);
-    margin-top: var(--spacing);
+    margin-bottom: var(--spacing);
 }
 
 .ca-mark-as-correct {
@@ -1988,8 +1988,8 @@ function displayTileCoords(coords) {
   const displayCoords = document.getElementsByClassName("ca-display-coords")[0];
   if (displayCoords !== void 0)
     displayCoords.remove();
-  const buttonsDiv = document.getElementsByClassName("mt-2 flex w-full items-center justify-between gap-1")[0];
-  if (buttonsDiv === void 0)
+  const paintButton = document.getElementsByClassName("selected-pixel")[0]?.lastElementChild;
+  if (paintButton == void 0)
     return;
   const template = document.getElementById("ca-coords-template").content.cloneNode(true);
   const span = template.querySelector("span");
@@ -2009,7 +2009,7 @@ function displayTileCoords(coords) {
       document.getElementsByClassName("game-selected-panel")[0]?.querySelector('[d="M7 19H5v-2h2v2Zm12 0h-2v-2h2v2ZM9 15v2H7v-2h2Zm8 2h-2v-2h2v2Zm-6-2H9v-2h2v2Zm4 0h-2v-2h2v2Zm-2-2h-2v-2h2v2Zm-2-2H9V9h2v2Zm4 0h-2V9h2v2ZM9 9H7V7h2v2Zm8 0h-2V7h2v2ZM7 7H5V5h2v2Zm12 0h-2V5h2v2Z"]')?.parentElement?.parentElement?.click();
     });
   }
-  buttonsDiv.parentElement?.insertBefore(template, buttonsDiv);
+  paintButton.insertBefore(template, paintButton.firstChild);
 }
 
 // dist/eventListeners.js

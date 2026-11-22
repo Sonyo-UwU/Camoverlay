@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Camoverlay
 // @namespace    https://github.com/Sonyo-UwU/
-// @version      1.18.0
+// @version      1.18.1
 // @description  A remake of Blue Marble
 // @author       Sonyo
 // @license      ISC

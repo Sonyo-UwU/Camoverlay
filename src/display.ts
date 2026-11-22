@@ -297,8 +297,8 @@ export function displayTileCoords(coords: PixelCoords) {
     if (displayCoords !== undefined)
         displayCoords.remove();
 
-    const buttonsDiv = document.getElementsByClassName('mt-2 flex w-full items-center justify-between gap-1')[0];
-    if (buttonsDiv === undefined)
+    const paintButton = document.getElementsByClassName('selected-pixel')[0]?.lastElementChild;
+    if (paintButton == undefined)
         return;
 
     const template = (document.getElementById('ca-coords-template') as HTMLTemplateElement).content.cloneNode(true) as DocumentFragment;
@@ -328,5 +328,5 @@ export function displayTileCoords(coords: PixelCoords) {
         });
     }
 
-    buttonsDiv.parentElement?.insertBefore(template, buttonsDiv);
+    paintButton.insertBefore(template, paintButton.firstChild);
 }
