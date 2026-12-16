@@ -1,11 +1,11 @@
 // ==UserScript==
 // @name         Camoverlay
 // @namespace    https://github.com/Sonyo-UwU/
-// @version      1.18.1
+// @version      1.18.2
 // @description  A remake of Blue Marble
 // @author       Sonyo
 // @license      ISC
-// @icon         https://cdn.bsky.app/img/avatar/plain/did:plc:kwmxodxbf5nshavpy5r5l3jj/bafkreiaddzuq5vgrpi3aeufp7gwkbameb426d4vb4zlxvc6c4vo23wkn5a@jpeg
+// @icon         https://cdn.discordapp.com/attachments/1382707842212958219/1579921810026401934/icon.png?ex=6b22d2d9&is=6b218159&hm=d9428170a8b684d3e1b1729c87492ec76aa8300f19d2a21651582ea8cd79047c&
 // @source       https://github.com/Sonyo-UwU/Camoverlay
 // @updateURL    https://github.com/Sonyo-UwU/Camoverlay/raw/refs/heads/main/out/Camoverlay.user.js
 // @downloadURL  https://raw.githubusercontent.com/Sonyo-UwU/Camoverlay/main/out/Camoverlay.user.js
@@ -1261,7 +1261,7 @@ function injectOverlay() {
     </template>
 
     <div id="ca-header">
-        <img id="ca-image-collapse" src="https://cdn.bsky.app/img/avatar/plain/did:plc:kwmxodxbf5nshavpy5r5l3jj/bafkreiaddzuq5vgrpi3aeufp7gwkbameb426d4vb4zlxvc6c4vo23wkn5a@jpeg" />
+        <img id="ca-image-collapse" src="https://cdn.discordapp.com/attachments/1382707842212958219/1579921810026401934/icon.png?ex=6b22d2d9&is=6b218159&hm=d9428170a8b684d3e1b1729c87492ec76aa8300f19d2a21651582ea8cd79047c&" />
         <h1>Camoverlay</h1>
         <button id="ca-discord" class="ca-icon-button tooltip tooltip-bottom" data-tip="Discord connection">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 71%; fill: #7298da">

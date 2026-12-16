@@ -528,18 +528,6 @@ class ManagerClass {
             };
         };
 
-        /*const hookedMapValues = function (this: Map<any, any>): MapIterator<any> {
-            this.forEach(v => {
-                if (v?.maps instanceof Set)
-                    (v.maps as Set<any>).forEach(x => {
-                        if (x?.flyTo) {
-                            Manager.wplaceMap = x;
-                            Map.prototype.values = origMapValues;
-                        }
-                    });
-            });
-            return origMapValues.call(this);
-        };*/
         Map.prototype.values = hookedMapValues;
 
         // Click on the canvas
