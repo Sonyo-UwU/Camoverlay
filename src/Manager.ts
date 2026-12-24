@@ -560,8 +560,7 @@ class ManagerClass {
             do {
                 await new Promise((resolve) => setTimeout(resolve, 50));
                 popup = (document.getElementsByClassName('game-selected-panel')[0]
-                    ?.querySelector('[d="M7 19H5v-2h2v2Zm12 0h-2v-2h2v2ZM9 15v2H7v-2h2Zm8 2h-2v-2h2v2Zm-6-2H9v-2h2v2Zm4 0h-2v-2h2v2Zm-2-2h-2v-2h2v2Zm-2-2H9V9h2v2Zm4 0h-2V9h2v2ZM9 9H7V7h2v2Zm8 0h-2V7h2v2ZM7 7H5V5h2v2Zm12 0h-2V5h2v2Z"]')
-                    ?.parentElement?.parentElement) as HTMLButtonElement | null;    
+                    ?.getElementsByClassName('[grid-area:close]')[0]) as HTMLButtonElement | null;    
                 i++;
             } while (popup == null && i < 10);
         }
