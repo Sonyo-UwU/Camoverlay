@@ -558,11 +558,11 @@ class ManagerClass {
             // Try to close popup
             let i = 0;
             do {
-                await new Promise((resolve) => setTimeout(resolve, 50));
+                await new Promise((resolve) => setTimeout(resolve, 100));
                 popup = (document.getElementsByClassName('game-selected-panel')[0]
                     ?.getElementsByClassName('[grid-area:close]')[0]) as HTMLButtonElement | null;    
                 i++;
-            } while (popup == null && i < 10);
+            } while (popup == null && i < 50);
         }
         popup?.click();
     }

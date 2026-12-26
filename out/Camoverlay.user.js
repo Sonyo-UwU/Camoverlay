@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Camoverlay
 // @namespace    https://github.com/Sonyo-UwU/
-// @version      1.18.4
+// @version      1.18.5
 // @description  A remake of Blue Marble
 // @author       Sonyo
 // @license      ISC
@@ -1060,10 +1060,10 @@ var ManagerClass = class _ManagerClass {
       canvas.dispatchEvent(clickEvent);
       let i2 = 0;
       do {
-        await new Promise((resolve) => setTimeout(resolve, 50));
+        await new Promise((resolve) => setTimeout(resolve, 100));
         popup = document.getElementsByClassName("game-selected-panel")[0]?.getElementsByClassName("[grid-area:close]")[0];
         i2++;
-      } while (popup == null && i2 < 10);
+      } while (popup == null && i2 < 50);
     }
     popup?.click();
   }
